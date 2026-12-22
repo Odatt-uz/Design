@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="500" viewBox="0 0 1044 1044" role="img" aria-labelledby="title desc">
+  <title id="title">Odatt</title>
+  <desc id="desc">White square app icon with a black abstract loop symbol.</desc>
+  <rect width="1044" height="1044" fill="#FFFFFF"/>
+  <g fill="#111111" transform="translate(-9.5 -10.5)">
+    <path d="M 748,307 C 686,262 615,238 540,238 C 350,238 191,404 191,578 C 191,646 221,711 263,711 C 276,711 286,706 296,697 L 365,635 C 377,624 381,614 381,599 C 381,580 380,566 380,547 C 380,468 447,405 529,405 C 562,405 576,411 603,411 C 621,411 630,406 641,397 Z"/>
+    <path transform="rotate(180 531.5 532.5)" d="M 748,307 C 686,262 615,238 540,238 C 350,238 191,404 191,578 C 191,646 221,711 263,711 C 276,711 286,706 296,697 L 365,635 C 377,624 381,614 381,599 C 381,580 380,566 380,547 C 380,468 447,405 529,405 C 562,405 576,411 603,411 C 621,411 630,406 641,397 Z"/>
+  </g>
+</svg>
